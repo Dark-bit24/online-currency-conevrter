@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XYZ Currency Converter</title>
+
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+<div class="app">
+
+    <!-- HEADER -->
+    <header>
+        <h1>XYZ Company</h1>
+        <p>Global Currency Converter</p>
+    </header>
+
+    <!-- MAIN CARD -->
+    <div class="card">
+
+        <label>Amount</label>
+        <input type="number" id="amount" value="1" min="0" step="0.01">
+
+        <div class="currency-row">
+
+            <div class="select-box">
+                <label>From</label>
+                <select id="fromCurrency">
+                    <option value="RWF">🇷🇼 Rwanda (RWF)</option>
+                    <option value="USD">🇺🇸 US Dollar (USD)</option>
+                    <option value="EUR">🇪🇺 Euro (EUR)</option>
+                    <option value="GBP">🇬🇧 British-Pound (GBP)</option>
+                    <option value="CNY">🇨🇳 Chinese Yuan (CNY)</option>
+                    <option value="JPY">🇯🇵 Japanese Yen (JPY)</option>
+                    <option value="KES">🇰🇪 Kenyan-Shilling (KES)</option>
+                    <option value="UGX">🇺🇬 Ugandan-Shilling (UGX)</option>
+                    <option value="TZS">🇹🇿 Tanzanian-Shilling (TZS)</option>
+                </select>
+            </div>
+
+            <div class="arrow">⇄</div>
+
+            <div class="select-box">
+                <label>To</label>
+                <select id="toCurrency">
+                    <option value="USD">🇺🇸 US Dollar (USD)</option>
+                    <option value="RWF">🇷🇼 Rwanda Franc (RWF)</option>
+                    <option value="EUR">🇪🇺 Euro (EUR)</option>
+                    <option value="GBP">🇬🇧 British Pound (GBP)</option>
+                    <option value="CNY">🇨🇳 Chinese Yuan (CNY)</option>
+                    <option value="JPY">🇯🇵 Japanese Yen (JPY)</option>
+                    <option value="KES">🇰🇪 Kenyan Shilling (KES)</option>
+                    <option value="UGX">🇺🇬 Ugandan Shilling (UGX)</option>
+                    <option value="TZS">🇹🇿 Tanzanian Shilling (TZS)</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- RESULT AREA -->
+        <div class="result-card">
+            <p id="rate"></p>
+            <h2 id="result">Loading...</h2>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="../js files/script.js"></script>
+</body>
+</html>
